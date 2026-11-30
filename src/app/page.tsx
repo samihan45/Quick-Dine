@@ -177,7 +177,7 @@ export default function Home() {
       <footer className="border-t border-stone-200 bg-white px-6 py-8 lg:px-10">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-3 text-sm text-stone-500 sm:flex-row">
           <p className="font-bold text-stone-800">Dine<span className="text-orange-500">Tap</span> <span className="font-normal text-stone-400">— Scan. Order. Dine.</span></p>
-          <p>Built with care · Project in active development</p>
+          <div className="flex flex-wrap items-center gap-5"><a href="/menu/demo" className="font-bold text-orange-600 transition hover:text-orange-700">Try the menu demo</a><p>Built with care · Project in active development</p></div>
         </div>
       </footer>
     </main>
