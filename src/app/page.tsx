@@ -91,6 +91,7 @@ export default function Home() {
             <a href="#features" className="rounded-full border border-stone-200 bg-white px-7 py-4 text-sm font-extrabold text-stone-800 transition hover:border-orange-300 hover:text-orange-700">
               Explore features
             </a>
+            <a href="/menu/demo" className="rounded-full border border-orange-200 bg-orange-50 px-7 py-4 text-sm font-extrabold text-orange-700 transition hover:bg-orange-100">Try menu demo</a>
           </div>
           <div className="mt-10 flex flex-wrap gap-x-7 gap-y-3 text-sm font-semibold text-stone-500">
             <span className="flex items-center gap-2"><QrCode size={17} className="text-orange-500" /> QR-powered</span>
